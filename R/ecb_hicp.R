@@ -26,13 +26,20 @@
 #' @examples
 #' \donttest{
 #' op <- options(readecb.cache_dir = tempdir())
-#' ecb_hicp(from = "2020-01")
-#' ecb_hicp(c("DE", "FR", "IT"), from = "2023-01")
+#' try({
+#'   ecb_hicp(from = "2020-01")
+#'   ecb_hicp(c("DE", "FR", "IT"), from = "2023-01")
+#' })
 #' options(op)
 #' }
 ecb_hicp <- function(country = "U2",
                      measure = c("annual_rate", "index", "monthly_rate"),
                      from = NULL, to = NULL, cache = TRUE) {
+  if (!is.character(country) || length(country) == 0L) {
+    cli::cli_abort("{.arg country} must be a non-empty character vector.")
+  }
+  country <- toupper(country)
+
   measure <- match.arg(measure)
   suffix <- switch(measure,
     annual_rate  = "ANR",
