@@ -1,6 +1,6 @@
 Package: readecb
 Title: Access 'European Central Bank' Data
-Version: 0.1.4
+Version: 0.1.5
 Authors@R: person("Charles", "Coverdale", email = "charlesfcoverdale@gmail.com", role = c("aut", "cre"))
 Description: Provides clean, tidy access to statistical data published by the
     'European Central Bank' ('ECB') via the 'ECB Data Portal' API
@@ -19,14 +19,14 @@ Language: en-GB
 URL: https://charlescoverdale.github.io/readecb/,
         https://github.com/charlescoverdale/readecb
 BugReports: https://github.com/charlescoverdale/readecb/issues
-RoxygenNote: 7.3.3
 Depends: R (>= 4.1.0)
 Imports: cli (>= 3.6.0), httr2 (>= 1.0.0), tools
 Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-09-09 10:07:11 UTC; charlescoverdale
+Packaged: 2026-11-01 14:08:21 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-09-09 10:40:07 UTC
+Date/Publication: 2026-11-01 15:10:02 UTC
